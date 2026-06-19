@@ -74,7 +74,7 @@ Created Created   Launched
 
 ### 🏗️ Architecture Diagram
 
-<img src="ScreenShots/Architecutr_04.png" width="900">
+<img src="ScreenShots/Architecutrr_04.png" width="900">
 
 ---
 
